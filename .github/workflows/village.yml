@@ -1,0 +1,43 @@
+name: Contribution Village
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  village:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Get latest Contribution Village release
+        id: latest
+        run: echo "tag=$(curl -s https://api.github.com/repos/FrancisTRdev/Contribution-Village/releases/latest | jq -r .tag_name)" >> "$GITHUB_OUTPUT"
+
+      - name: Download Contribution Village action
+        uses: actions/checkout@v4
+        with:
+          repository: FrancisTRdev/Contribution-Village
+          ref: ${{ steps.latest.outputs.tag }}
+          path: .village-action
+
+      - name: Generate village SVGs
+        uses: ./.village-action
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push village SVGs
+        run: |
+          rm -rf .village-action
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add village.svg village-dark.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update contribution village [skip ci]"
+          git push

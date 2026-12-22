@@ -1,67 +1,128 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Fahad Vidjar Apriza — @ZarXD" src="./assets/header-dark.svg" width="100%" />
-</picture>
+<div align="center">
+  <h1>Hi, I'm Fahad! 👋</h1>
+  <h3>Web Developer &amp; Systems Tinkerer</h3>
+  <sub>Build useful systems, keep things simple, and ship reliably.</sub>
+</div>
 
 <br/>
 
-**Day-to-day** — IT Staff at **PT Banyu Iqbal Kahuripan**, building internal web applications and operational tools with `Laravel`, `Filament PHP`, `React`, `Next.js`, `MySQL`, and `Docker`.
+<div align="center">
+  <img width="100%" height="auto" alt="Cover Banner" src="./assets/cover.svg" />
+</div>
 
-**After-hours** — Low-level tinkering: custom OpenCore/Hackintosh setups, native macOS hardware utilities in `Swift`, and experimental `XNU` / iOS bring-up on Android devices.
+<br/>
 
-### Latest Writing from [heyiza.xyz](https://heyiza.xyz/blog)
+<div align="center">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=for-the-badge" height="28" alt="Laravel" />
+  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="28" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="28" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white&style=for-the-badge" height="28" alt="Astro" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="28" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=black&style=for-the-badge" height="28" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" height="28" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" height="28" alt="Docker" />
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="28" alt="Python" />
+  <img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white&style=for-the-badge" height="28" alt="Swift" />
+  <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge" height="28" alt="C++" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="28" alt="Git" />
+</div>
+
+###
+
+## 🛠️ Featured Projects
+
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+  <td align="center" valign="top" width="33%">
+    <strong><a href="https://github.com/ZarXD/ClevoSense-macOS">ClevoSense-macOS</a></strong><br/><br/>
+    <sub>Native macOS fan, power, battery charge limit, GPU telemetry &amp; Clevo RGB keyboard control</sub><br/><br/>
+    <sub>⚡ Swift &nbsp;•&nbsp; macOS</sub>
+  </td>
+  <td align="center" valign="top" width="33%">
+    <strong><a href="https://github.com/ZarXD/Acer-Aspire-7-A715-59G-Hackintosh-EFI">Acer Aspire 7 Hackintosh EFI</a></strong><br/><br/>
+    <sub>OpenCore EFI, custom ACPI/kext patches &amp; post-install docs for macOS Tahoe / Sequoia</sub><br/><br/>
+    <sub>🧩 OpenCore &nbsp;•&nbsp; C++ / ACPI</sub>
+  </td>
+  <td align="center" valign="top" width="33%">
+    <strong><a href="https://github.com/ZarXD/ios-riva">ios-riva</a></strong><br/><br/>
+    <sub>Experimental iOS 16 userland + XNU kernel bring-up on Redmi Note 10 Pro (<code>sweet</code>)</sub><br/><br/>
+    <sub>🔬 Python &nbsp;•&nbsp; XNU</sub>
+  </td>
+</tr>
+</table>
+
+###
+
+## 📝 Latest Articles from heyiza.xyz
 
 <!-- START_SECTION:blog -->
-- `Dec 19, 2026` — [Zero-API Per-Page OG Images in Astro with Sharp](https://heyiza.xyz/blog/astro-per-page-og-images-sharp/)
-- `Dec 18, 2026` — [Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia](https://heyiza.xyz/blog/downgrade-macos-tahoe-to-sequoia/)
-- `Dec 12, 2026` — [Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudflare Pages](https://heyiza.xyz/blog/astro-cloudflare-lighthouse-100/)
-- `Dec 12, 2026` — [Hello, World](https://heyiza.xyz/blog/hello-world/)
-- `Dec 11, 2026` — [Running macOS Tahoe on an Acer Aspire 7 A715-59G: Kext & ACPI Notes](https://heyiza.xyz/blog/acer-aspire-7-hackintosh-notes/)
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+<td align="center" valign="middle" width="33%">
+  <a href="https://heyiza.xyz/blog/astro-per-page-og-images-sharp/">
+    <img src="https://heyiza.xyz/og/blog/astro-per-page-og-images-sharp.png" alt="Zero-API Per-Page OG Images in Astro with Sharp" width="100%" />
+  </a>
+</td>
+<td align="center" valign="middle" width="33%">
+  <a href="https://heyiza.xyz/blog/downgrade-macos-tahoe-to-sequoia/">
+    <img src="https://heyiza.xyz/og/blog/downgrade-macos-tahoe-to-sequoia.png" alt="Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia" width="100%" />
+  </a>
+</td>
+<td align="center" valign="middle" width="33%">
+  <a href="https://heyiza.xyz/blog/astro-cloudflare-lighthouse-100/">
+    <img src="https://heyiza.xyz/og/blog/astro-cloudflare-lighthouse-100.png" alt="Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudflare Pages" width="100%" />
+  </a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%" height="68">
+  <strong><a href="https://heyiza.xyz/blog/astro-per-page-og-images-sharp/" title="Zero-API Per-Page OG Images in Astro with Sharp">Zero-API Per-Page OG Images in Astro with Sharp</a></strong>
+</td>
+<td align="center" valign="top" width="33%" height="68">
+  <strong><a href="https://heyiza.xyz/blog/downgrade-macos-tahoe-to-sequoia/" title="Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia">Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia</a></strong>
+</td>
+<td align="center" valign="top" width="33%" height="68">
+  <strong><a href="https://heyiza.xyz/blog/astro-cloudflare-lighthouse-100/" title="Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudflare Pages">Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudfl…</a></strong>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>📅 Dec 19, 2026 &nbsp;•&nbsp; 🏷️ Astro</sub>
+</td>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>📅 Dec 18, 2026 &nbsp;•&nbsp; 🏷️ macOS</sub>
+</td>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>📅 Dec 12, 2026 &nbsp;•&nbsp; 🏷️ Astro</sub>
+</td>
+</tr>
+</table>
+<p align="right">
+  <a href="https://heyiza.xyz/blog"><strong>View all articles on heyiza.xyz →</strong></a>
+</p>
 <!-- END_SECTION:blog -->
 
-### Recent Activity
+###
 
-<!-- START_SECTION:activity -->
-- `Dec 22` — Starred [RustXNG/RustXNG](https://github.com/RustXNG/RustXNG)
-- `Dec 22` — Starred [Peterdobby/XR-iOS26](https://github.com/Peterdobby/XR-iOS26)
-- `Dec 20` — Starred [amy-and-nicole/iphone-7-7p-ios-17](https://github.com/amy-and-nicole/iphone-7-7p-ios-17)
-- `Dec 18` — Starred [Wizhill05/agy-at-home](https://github.com/Wizhill05/agy-at-home)
-- `Dec 15` — Pushed updates to [`ios-riva`](https://github.com/ZarXD/ios-riva)
-<!-- END_SECTION:activity -->
+## 📫 Connect with me
 
-### Selected Work
+<div align="center">
+  <a href="https://heyiza.xyz" target="_blank"><img src="https://img.shields.io/static/v1?message=heyiza.xyz&logo=safari&label=&color=0F172A&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="Website" /></a>
+  <a href="mailto:banghads09@gmail.com" target="_blank"><img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=EA4335&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="Email" /></a>
+  <a href="https://github.com/ZarXD" target="_blank"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="GitHub" /></a>
+</div>
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [**ClevoSense-macOS**](https://github.com/ZarXD/ClevoSense-macOS) | Native macOS fan, power, battery limit, GPU telemetry & RGB keyboard control | `Swift` |
-| [**Acer-Aspire-7-Hackintosh-EFI**](https://github.com/ZarXD/Acer-Aspire-7-A715-59G-Hackintosh-EFI) | OpenCore EFI, custom ACPI/kext patches & post-install docs for macOS Tahoe | `C++` `ACPI` |
-| [**ios-riva**](https://github.com/ZarXD/ios-riva) | Experimental iOS 16 userland + XNU bring-up on Redmi Note 10 Pro (`sweet`) | `Python` `XNU` |
-| [**heyiza.xyz**](https://heyiza.xyz) | Personal site, project showcase, and technical notes | `Astro` `Web` |
-
-### Stats
+<br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZarXD&show_icons=true&theme=transparent&title_color=f0f6fc&text_color=8b949e&icon_color=8b949e&ring_color=58a6ff&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ZarXD&show_icons=true&theme=transparent&title_color=1f2328&text_color=57606a&icon_color=57606a&ring_color=0969da&hide_border=true" />
-    <img height="160" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ZarXD&show_icons=true&theme=transparent&title_color=f0f6fc&text_color=8b949e&icon_color=8b949e&ring_color=58a6ff&hide_border=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ZarXD&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=f0f6fc&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=6e7681&stroke=30363d&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ZarXD&theme=transparent&ring=0969da&fire=0969da&currStreakLabel=1f2328&sideLabels=57606a&currStreakNum=1f2328&sideNums=1f2328&dates=6e7781&stroke=d0d7de&hide_border=true" />
-    <img height="160" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=ZarXD&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=f0f6fc&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=6e7681&stroke=30363d&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="./village-dark.svg" />
+    <img alt="Contribution Village" src="./village.svg" width="100%" />
   </picture>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg?v=2" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg?v=2" width="100%" />
-</picture>
-
 <div align="center">
 <!-- START_SECTION:updated -->
-<sub><a href="https://heyiza.xyz">heyiza.xyz</a> · <a href="mailto:banghads09@gmail.com">banghads09@gmail.com</a> · Auto-synced Dec 22, 2026 · 16:06 WIB</sub>
+<sub>Auto-synced via GitHub Actions · Dec 22, 2026 · 16:09 WIB</sub>
 <!-- END_SECTION:updated -->
 </div>
