@@ -16,8 +16,8 @@ Web Developer based in Karawang, West Java — building web apps & tinkering wit
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,ts,c,cpp,rust,swift,git,linux,docker&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,ts,c,cpp,rust,swift,git,linux,docker&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cc%2Ccpp%2Crust%2Cswift%2Cgit%2Clinux%2Cdocker&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cc%2Ccpp%2Crust%2Cswift%2Cgit%2Clinux%2Cdocker&theme=light" />
     <img alt="Tech Stack" src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,rust,swift,git,linux,docker&theme=dark" />
   </picture>
 </div>
@@ -43,8 +43,8 @@ Web Developer based in Karawang, West Java — building web apps & tinkering wit
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg?v=1" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg?v=1" width="100%" />
   </picture>
 </div>
