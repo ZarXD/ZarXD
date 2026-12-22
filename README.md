@@ -1,7 +1,50 @@
-<picture decoding="async" loading="lazy">
-  <source media="(prefers-color-scheme: light)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=ZarXD&screen_effect=false&background=linear-gradient(to%20bottom%20right%2C%20%2374dcc4%2C%20%234597e9)&include_all_commits=true">
-  <source media="(prefers-color-scheme: dark)" srcset="https://pixel-profile.vercel.app/api/github-stats?username=ZarXD&screen_effect=true&background=linear-gradient(to%20bottom%20right%2C%20%235580eb%2C%20%232aeeff)&include_all_commits=true">
-  <img alt="github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=ZarXD&screen_effect=false&background=linear-gradient(to%20bottom%20right%2C%20%2374dcc4%2C%20%234597e9)&include_all_commits=true">
-</picture>
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/devnazir/devnazir/output/snake.svg" alt="Snake animation" width="100%" />
+### Hi, I'm Fahad Vidjar Apriza 👋
+
+Web Developer based in Karawang, West Java — building web apps & tinkering with low-level systems.
+
+[![Website](https://img.shields.io/badge/heyiza.xyz-0f172a?style=flat-square&logo=safari&logoColor=white)](https://heyiza.xyz)
+[![Email](https://img.shields.io/badge/Email-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:banghads09@gmail.com)
+[![GitHub](https://img.shields.io/badge/ZarXD-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ZarXD)
+
+</div>
+
+---
+
+### Tech Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,ts,c,cpp,rust,swift,git,linux,docker&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,js,ts,c,cpp,rust,swift,git,linux,docker&theme=light" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,rust,swift,git,linux,docker&theme=dark" />
+  </picture>
+</div>
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZarXD&show_icons=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ZarXD&show_icons=true&theme=transparent&title_color=0969da&text_color=24292f&icon_color=0969da&hide_border=true" />
+    <img height="170" alt="ZarXD GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ZarXD&show_icons=true&theme=transparent&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ZarXD&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ZarXD&theme=transparent&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=24292f&currStreakNum=24292f&sideNums=24292f&dates=57606a&hide_border=true" />
+    <img height="170" alt="ZarXD GitHub Streak" src="https://streak-stats.demolab.com?user=ZarXD&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&hide_border=true" />
+  </picture>
+</div>
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/ZarXD/ZarXD/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
