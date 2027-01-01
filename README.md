@@ -59,6 +59,11 @@
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
 <td align="center" valign="middle" width="33%">
+  <a href="https://heyiza.xyz/blog/porting-cheip-os-redmi-5a/">
+    <img src="https://heyiza.xyz/og/blog/porting-cheip-os-redmi-5a.png" alt="Porting Cheip OS (Mainline Linux) to Xiaomi Redmi 5A" width="100%" />
+  </a>
+</td>
+<td align="center" valign="middle" width="33%">
   <a href="https://heyiza.xyz/blog/astro-per-page-og-images-sharp/">
     <img src="https://heyiza.xyz/og/blog/astro-per-page-og-images-sharp.png" alt="Zero-API Per-Page OG Images in Astro with Sharp" width="100%" />
   </a>
@@ -68,32 +73,27 @@
     <img src="https://heyiza.xyz/og/blog/downgrade-macos-tahoe-to-sequoia.png" alt="Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia" width="100%" />
   </a>
 </td>
-<td align="center" valign="middle" width="33%">
-  <a href="https://heyiza.xyz/blog/astro-cloudflare-lighthouse-100/">
-    <img src="https://heyiza.xyz/og/blog/astro-cloudflare-lighthouse-100.png" alt="Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudflare Pages" width="100%" />
-  </a>
-</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%" height="68">
+  <strong><a href="https://heyiza.xyz/blog/porting-cheip-os-redmi-5a/" title="Porting Cheip OS (Mainline Linux) to Xiaomi Redmi 5A">Porting Cheip OS (Mainline Linux) to Xiaomi Redmi 5A</a></strong>
+</td>
 <td align="center" valign="top" width="33%" height="68">
   <strong><a href="https://heyiza.xyz/blog/astro-per-page-og-images-sharp/" title="Zero-API Per-Page OG Images in Astro with Sharp">Zero-API Per-Page OG Images in Astro with Sharp</a></strong>
 </td>
 <td align="center" valign="top" width="33%" height="68">
   <strong><a href="https://heyiza.xyz/blog/downgrade-macos-tahoe-to-sequoia/" title="Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia">Why I Downgraded My Hackintosh from macOS Tahoe to Sequoia</a></strong>
 </td>
-<td align="center" valign="top" width="33%" height="68">
-  <strong><a href="https://heyiza.xyz/blog/astro-cloudflare-lighthouse-100/" title="Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudflare Pages">Hitting 100/100 Lighthouse on an Astro Portfolio with Cloudfl…</a></strong>
-</td>
 </tr>
 <tr>
+<td align="center" valign="middle" width="33%" height="32">
+  <sub>📅 Jan 01, 2027 &nbsp;•&nbsp; 🏷️ Linux</sub>
+</td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>📅 Dec 19, 2026 &nbsp;•&nbsp; 🏷️ Astro</sub>
 </td>
 <td align="center" valign="middle" width="33%" height="32">
   <sub>📅 Dec 18, 2026 &nbsp;•&nbsp; 🏷️ macOS</sub>
-</td>
-<td align="center" valign="middle" width="33%" height="32">
-  <sub>📅 Dec 12, 2026 &nbsp;•&nbsp; 🏷️ Astro</sub>
 </td>
 </tr>
 </table>
@@ -123,6 +123,6 @@
 
 <div align="center">
 <!-- START_SECTION:updated -->
-<sub>Auto-synced via GitHub Actions · Jan 01, 2027 · 12:40 WIB</sub>
+<sub>Auto-synced via GitHub Actions · Jan 01, 2027 · 21:37 WIB</sub>
 <!-- END_SECTION:updated -->
 </div>
